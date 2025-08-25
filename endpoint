@@ -1,0 +1,5 @@
+{
+  "event": "business.test_event",
+  "timestamp": "<ISO_8601_TIMESTAMP>",
+  "data": {}
+}
